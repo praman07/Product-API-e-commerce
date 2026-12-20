@@ -4,3 +4,8 @@ temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
 config.bat
+
+# local environment secrets
+.env
+.env.*
+!.env.example
