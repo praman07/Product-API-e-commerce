@@ -1,2 +1,7 @@
 node_modules/
 .gitignore
+
+# local environment secrets
+.env
+.env.*
+!.env.example
